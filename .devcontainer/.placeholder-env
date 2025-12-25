@@ -1,0 +1,12 @@
+# .devcontainer/.placeholder-env
+# Placeholder environment variables for the devcontainer.
+# Format: KEY=value
+# Important: do NOT commit real secrets. Use a secrets manager or local-only .env.
+
+# App configuration (example)
+SECRET_KEY=change_me_to_a_secure_value
+
+# Proxy (optional)
+HTTP_PROXY=
+HTTPS_PROXY=
+NO_PROXY=localhost,127.0.0.1

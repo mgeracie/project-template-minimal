@@ -2,7 +2,7 @@ FROM python:3.12-bookworm
 
 RUN apt-get update && \
     curl -fsSL https://deb.nodesource.com/setup_lts.x | bash && \
-    apt-get install -y --no-install-recommends openjdk-17-jre-headless gnupg nodejs && \
+    apt-get install -y --no-install-recommends gnupg nodejs openjdk-17-jre-headless && \
     rm -rf /var/lib/apt/lists/* && \
     pip install --no-cache-dir --upgrade pip
 

@@ -1,5 +1,9 @@
 {
     "cSpell.words": [
         "sonarlint"
-    ]
+    ],
+    "sonarlint.connectedMode.project": {
+        "connectionId": "mrg-lab",
+        "projectKey": "mgeracie_test_project"
+    }
 }

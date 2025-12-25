@@ -27,8 +27,23 @@
 				"streetsidesoftware.code-spell-checker"
 			]
 		}
-	}
+	},
 
 	// Uncomment to connect as root instead. More info: https://aka.ms/dev-containers-non-root.
 	// "remoteUser": "root"
+
+	// Pass an env-file into the container at runtime. Create a local
+	// `.devcontainer/.env` (copy from `.devcontainer/.env.example`) and do
+	// NOT commit it to version control. Dev Containers will pass these
+	// variables into the running container using Docker's `--env-file`.
+	"runArgs": [
+		"--env-file", ".devcontainer/.env"
+	]
+
+	// containerEnv can provide defaults or map local env values. These are
+	// available inside the container as environment variables.
+	// "containerEnv": {
+	// 	"PORT": "8080",
+	// 	"NODE_ENV": "development"
+	// }
 }
